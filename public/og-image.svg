@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080b14" />
+      <stop offset="100%" stop-color="#131a2e" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="50%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="980" cy="130" r="220" fill="#6366f1" opacity="0.22" />
+  <circle cx="180" cy="540" r="200" fill="#06b6d4" opacity="0.16" />
+  <text x="90" y="300" font-family="Inter, Sora, sans-serif" font-size="72" font-weight="700" fill="#ffffff">
+    Mustafijul Islam Emon
+  </text>
+  <text x="90" y="380" font-family="Inter, Sora, sans-serif" font-size="40" font-weight="600" fill="url(#accent)">
+    Developer · Debater · Leader
+  </text>
+  <text x="90" y="450" font-family="Inter, Sora, sans-serif" font-size="26" fill="#97a3ba">
+    Software Developer · Competitive Programmer · National Debater
+  </text>
+  <rect x="90" y="500" width="220" height="58" rx="29" fill="url(#accent)" />
+  <text x="200" y="537" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="600" fill="#0b1120">
+    Explore my portfolio
+  </text>
+</svg>
