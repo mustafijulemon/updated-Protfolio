@@ -1,17 +1,17 @@
 # Professional Portfolio — React + Vite + Tailwind (Vercel-ready)
 
-A modern, single-page developer portfolio built with **React 19**, **TypeScript**, **Vite**, **Tailwind CSS v4** and **Framer Motion**. Dark/light theme, fully responsive, zero backend required, and deployable to Vercel in one click.
+A professional, responsive portfolio for Mustafijul Islam Emon, built with **React 19**, **TypeScript**, **Vite**, **Tailwind CSS v4** and **Framer Motion**. It brings together software development, competitive programming, debate, student leadership, media coverage and contact information. Includes dark/light themes and Vercel deployment configuration.
 
 ---
 
 ## ✨ Features
 
-- **Hero** — availability badge, rotating role titles, animated profile card, floating stat badges
+- **Hero** — editorial-style introduction, portrait, rotating professional and leadership roles, key achievement metrics and CV/social links
 - **About** — bio, focus cards and education
 - **Skills** — programming, web, backend, database, and tooling skills
 - **Work** — filterable project grid (all / web / tooling / design / mobile) with live-demo & source links
-- **CSE-first highlights** — CGPA, ICPC and BIUPC results first, followed by academic and extracurricular achievements
-- **Current roles** — on-site Software Developer Intern at GoInnovior Limited and remote Content Writer at Oriqon Group
+- **Achievements** — CGPA, ICPC and BIUPC results, academic distinction, national debate and student leadership
+- **Experience** — on-site Software Developer Intern at GoInnovior Limited, remote Content Writer at Oriqon Group, Debating Club of BUBT presidency and other leadership/competition experience
 - **Debate galleries** — national televised appearances, competition organizing, and distinct mentor/adjudicator/champion roles
 - **Workshops & sessions** — a public speaking workshop and other student learning events
 - **Press coverage** — selected newspaper features and media mentions
@@ -97,7 +97,7 @@ browser. `vercel.json` already contains the build settings and cache headers.
 
 1. **Custom domain** — Vercel → Project → Settings → Domains → add `yourdomain.com`.
 2. **Set your deployment URL** — add a sitemap and canonical URL after choosing the final domain.
-3. **Update social preview** — edit `public/og-image.svg` (name, role, colours).
+3. **Update social preview** — edit `public/og-image.svg` (name, roles, colours).
 4. **Update the favicon** — replace `public/favicon.svg` (the monogram is generated from your initials).
 
 ---
@@ -121,7 +121,7 @@ The component posts the form to that endpoint automatically and shows a success 
 
 ```
 portfolio/
-├─ public/                 favicon, og-image, resume.pdf, robots.txt, achievements/, debate/, debate-events/, workshops/, press/
+├─ public/                 favicon, social preview, robots.txt, debate/, debate-events/, workshops/, press/
 ├─ src/
 │  ├─ components/          Navbar, Hero, About, Skills, Projects, Experience, Contact, Footer…
 │  ├─ data/siteConfig.ts   ← all content in one place
