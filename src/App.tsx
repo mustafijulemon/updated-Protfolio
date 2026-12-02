@@ -36,10 +36,10 @@ export default function App() {
       <Navbar />
 
       <main>
+        <About />
         <Hero />
         <Projects />
         <Achievements />
-        <About />
         <Experience />
         <Skills />
         <TvDebate />
