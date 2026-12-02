@@ -70,16 +70,16 @@ function ProjectCard({ project }: { project: Project }) {
           ))}
         </div>
 
-        <div className="mt-5 flex items-center gap-4 border-t border-line pt-4 text-[13px] font-medium">
+        <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-line pt-4 text-[13px] font-medium">
           {project.links.demo && (
             <a
               href={project.links.demo}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 text-brand-600 transition-colors hover:text-brand-500 dark:text-brand-300"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-brand-500 px-3 py-2 text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-brand-600"
             >
               <ExternalLink size={14} />
-              Live demo
+              Live Site
             </a>
           )}
           {project.links.repo && (
@@ -87,10 +87,10 @@ function ProjectCard({ project }: { project: Project }) {
               href={project.links.repo}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 text-muted transition-colors hover:text-ink"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-line px-3 py-2 text-muted transition-all hover:-translate-y-0.5 hover:border-brand-400/60 hover:text-brand-500"
             >
               <FolderGit2 size={14} />
-              Source code
+              Source Code
             </a>
           )}
           <a
@@ -123,7 +123,7 @@ export default function Projects() {
               eyebrow="Selected work"
               title="Academic and personal"
               accent="project work."
-              subtitle="A selection of software development projects, including club management and healthcare applications."
+              subtitle="A selection of live applications and source-code projects, including my portfolio, internship assignments, club management, and healthcare applications."
             />
           </Reveal>
 

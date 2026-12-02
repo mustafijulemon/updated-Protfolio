@@ -37,11 +37,11 @@ export default function App() {
 
       <main>
         <Hero />
+        <Projects />
         <Achievements />
         <About />
         <Experience />
         <Skills />
-        <Projects />
         <TvDebate />
         <Workshops />
         <PressCoverage />

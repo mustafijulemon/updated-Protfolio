@@ -16,13 +16,6 @@ export default function Hero() {
     return () => clearInterval(id);
   }, [roles.length]);
 
-  const initials = siteConfig.name
-    .split(" ")
-    .map((w) => w[0])
-    .slice(0, 2)
-    .join("")
-    .toUpperCase();
-
   return (
     <section id="home" className="relative overflow-hidden pt-24 pb-12 md:pt-32 md:pb-16">
       {/* decorative background */}
@@ -153,9 +146,12 @@ export default function Hero() {
             <div className="relative flex items-center gap-4">
               <div className="relative">
                 <span className="absolute inset-0 rounded-3xl bg-gradient-to-br from-brand-500 to-accent-400 blur-[2px]" />
-                <span className="relative grid h-20 w-20 place-items-center rounded-3xl bg-surface-2 text-2xl font-bold text-brand-600 dark:text-brand-300">
-                  {initials}
-                </span>
+                <img
+                  src={siteConfig.avatarUrl}
+                  alt={siteConfig.name}
+                  className="relative h-20 w-20 rounded-3xl border-2 border-surface object-cover"
+                  referrerPolicy="no-referrer"
+                />
               </div>
               <div>
                 <p className="text-lg font-semibold leading-tight">{siteConfig.name}</p>

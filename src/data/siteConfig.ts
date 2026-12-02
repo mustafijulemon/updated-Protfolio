@@ -101,6 +101,55 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Personal Portfolio",
+    tagline: "Developer portfolio",
+    description: "A responsive portfolio showcasing my projects, skills, achievements, and professional journey.",
+    tags: ["React", "TypeScript", "Tailwind CSS", "Vite"],
+    category: "web",
+    year: "2026",
+    featured: true,
+    links: {
+      demo: "https://mustafijulemon-protfolio.vercel.app/",
+      repo: "https://github.com/mustafijulemon/updated-Protfolio",
+    },
+  },
+  {
+    title: "BUBTDC Website",
+    tagline: "Debating club website",
+    description: "The official website for the Debating Club of Bangladesh University of Business and Technology.",
+    tags: ["React", "Website", "Vercel"],
+    category: "web",
+    featured: true,
+    links: {
+      demo: "https://bubtdc-website.vercel.app/",
+      repo: "https://github.com/mustafijulemon/BUBTDC-WEBSITE",
+    },
+  },
+  {
+    title: "Assignment-02: EdTech",
+    tagline: "Educational technology project",
+    description: "A modern EdTech web application developed as part of my internship assignment.",
+    tags: ["React", "EdTech", "Internship"],
+    category: "web",
+    featured: true,
+    links: {
+      demo: "https://assignment-02-edtech.vercel.app/",
+      repo: "https://github.com/mustafijulemon/Intern-Assignment/tree/main/Assignment-02-EdTech",
+    },
+  },
+  {
+    title: "Assignment-03: Genius Car",
+    tagline: "Automotive web application",
+    description: "A car service and automotive web application developed as part of my internship assignment.",
+    tags: ["React", "Genius Car", "Internship"],
+    category: "web",
+    featured: true,
+    links: {
+      demo: "https://assignment-03-genius-car.vercel.app/",
+      repo: "https://github.com/mustafijulemon/Intern-Assignment/tree/main/Assignment-03-Genius-Car",
+    },
+  },
+  {
     title: "BUBT Smart Management",
     tagline: "Software Development Project 1",
     description: "An academic software development project completed as part of SDP 1.",

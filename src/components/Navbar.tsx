@@ -81,8 +81,11 @@ export default function Navbar() {
             </AnimatePresence>
           </button>
 
-          <a href="#contact" className="btn-primary hidden !px-5 !py-2.5 !text-sm sm:inline-flex">
-            Let&apos;s talk
+          <a
+            href={`mailto:${siteConfig.email}?subject=${encodeURIComponent("Hello Mustafijul")}`}
+            className="btn-primary hidden !px-5 !py-2.5 !text-sm sm:inline-flex"
+          >
+            Email me
           </a>
 
           <button
@@ -121,8 +124,12 @@ export default function Navbar() {
                   {link.label}
                 </a>
               ))}
-              <a href="#contact" onClick={() => setOpen(false)} className="btn-primary mt-4 justify-center">
-                Let&apos;s talk
+              <a
+                href={`mailto:${siteConfig.email}?subject=${encodeURIComponent("Hello Mustafijul")}`}
+                onClick={() => setOpen(false)}
+                className="btn-primary mt-4 justify-center"
+              >
+                Email me
               </a>
             </nav>
           </motion.div>
